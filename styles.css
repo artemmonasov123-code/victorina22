@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+    padding: 0;
+    background: white;
+}
+
+#quizBlock, #resultBlock {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #f0f0f0;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+h2, h5, p {
+    margin: 10px 0;
+}
+
+#progressFill {
+    background: green;
+    height: 20px;
+    width: 0%;
+}
+
+#answersDiv {
+    margin: 15px 0;
+}
+
+#answersDiv button {
+    display: block;
+    width: 100%;
+    margin: 8px 0;
+    padding: 8px;
+    text-align: left;
+    background: #ddd;
+    border: 1px solid #888;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.correct {
+    background-color: #8bc34a !important;
+}
+
+
+.wrong {
+    background-color: #ef9a9a !important;
+}
+
+button {
+    padding: 6px 12px;
+    margin-right: 10px;
+    margin-top: 10px;
+    font-size: 16px;
+    background: #e0e0e0;
+    border: 1px solid #999;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+#restartBtn {
+    background: #ccc;
+}
